@@ -24,7 +24,7 @@ Some mints issued coins on different standards throughout time. For example, Pos
 In our set of data that identifies the standard on which each mint issued its coins, the standard used by 479 mints (of the 547 mints that are identified in hoards by ICGH) is undetermined. This probably renders the findings to be very inaccurate.
 
 #### Findings
-[Tableau View](https://public.tableau.com/profile/thomas.posillico#!/vizhome/GreekCoinHoards/Sheet1)
+[Tableau Sheet](https://public.tableau.com/profile/thomas.posillico#!/vizhome/GreekCoinHoards/Sheet1)
 
 As it is easily seen on the Tableau sheet, the coins minted on the Achaean standard stay on the Italian peninsula and in Sicily. The coins on the Aeginetan standard are largely found in the area of modern Greece and are scattered throughout hoards to the east. No mixing of the two standards is observed. Coins on either of the two standards hardly ever creep into the areas where coins of the other standard are found.
 
