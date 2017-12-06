@@ -1,5 +1,3 @@
-Roman Imperial Coinage
-
 #### **Research Question** 
 Of the eight coins that our group cataloged, three depicted a seated figure on the reverse type. So, we questioned the significance of this, and sought to determine whether being seated served as a sort of identifier of certain figures. Is being seated an identifier of certain figures?
 
