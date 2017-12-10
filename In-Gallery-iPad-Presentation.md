@@ -4,7 +4,7 @@
 
 They're not just tired of standing...some figures on the reverse side of roman imperial coinage are more identifiable because they are seated!
 
-![seated roma](http://ikmk.smb.museum/object?lang=en&id=18226281&view=rs)
+![pic](http://ikmk.smb.museum/object?lang=en&id=18226281&view=rs)
 
 ---
 
