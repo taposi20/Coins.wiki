@@ -11,7 +11,9 @@ About 15% of imperial coins have a seated figure depicted on the reverse type. T
 
 ---
 
-It is not uncommon to see a figure seated on at least one of the issues on which he/she appears. However, a few certain figures appear seated more often than not. [Graphical Visualization](https://public.tableau.com/profile/thomas.posillico#!/vizhome/FiguresSeatedonReverseofRomanImperialCoins/Sheet1)
+It is not uncommon to see a figure seated on at least one of the issues on which he/she appears. However, a few certain figures appear seated more often than not. 
+
+[Graphical Visualization](https://public.tableau.com/profile/thomas.posillico#!/vizhome/FiguresSeatedonReverseofRomanImperialCoins/Sheet1)
 
 For these 14 figures, their being seated is not merely coincidental but probably serves the purpose of being an identifying characteristic.  
 
